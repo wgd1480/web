@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI 内容中台</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="logo">AI 内容中台</div>
+      <nav>
+        <a href="#dashboard">首页</a>
+        <a href="#projects">项目</a>
+        <a href="#prompts">提示词</a>
+        <a href="#outputs">结果库</a>
+        <a href="#docs">文档</a>
+        <a href="#trends">前沿</a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section id="dashboard" class="hero">
+        <h1>你的 AI 创作与知识管理网站（可直接用）</h1>
+        <p>用于管理图片/视频提示词、技术文档、项目进度和最新 AI 资讯。</p>
+        <button id="quickAddBtn">+ 快速新建条目</button>
+      </section>
+
+      <section class="stats-grid">
+        <article>
+          <h3>本周图片</h3>
+          <p id="imgCount">24</p>
+        </article>
+        <article>
+          <h3>本周视频</h3>
+          <p id="videoCount">8</p>
+        </article>
+        <article>
+          <h3>活跃项目</h3>
+          <p id="projectCount">5</p>
+        </article>
+        <article>
+          <h3>提示词模板</h3>
+          <p id="promptCount">36</p>
+        </article>
+      </section>
+
+      <section id="projects" class="card">
+        <h2>Projects 项目</h2>
+        <ul>
+          <li><strong>短视频批量生产</strong>：脚本生成 → 分镜 → 视频生成 → 字幕。</li>
+          <li><strong>品牌视觉海报</strong>：参考图管理 + 统一风格提示词。</li>
+          <li><strong>AI 学习知识库</strong>：前沿技术整理 + 实验记录。</li>
+        </ul>
+      </section>
+
+      <section id="prompts" class="card">
+        <h2>Prompts 提示词库</h2>
+        <form id="promptForm" class="form-row">
+          <input id="promptTitle" placeholder="模板名称（例：电商主图）" required />
+          <input id="promptText" placeholder="输入提示词..." required />
+          <button type="submit">添加模板</button>
+        </form>
+        <ul id="promptList"></ul>
+      </section>
+
+      <section id="outputs" class="card">
+        <h2>Outputs 结果库</h2>
+        <p>统一管理图片、视频与脚本，并可关联对应提示词版本。</p>
+        <div class="pill-group">
+          <span class="pill">图片库</span>
+          <span class="pill">视频库</span>
+          <span class="pill">脚本库</span>
+          <span class="pill">版本对比</span>
+        </div>
+      </section>
+
+      <section id="docs" class="card">
+        <h2>Docs 技术文档</h2>
+        <p>沉淀教程、踩坑与 SOP，让每一次试错都可以复用。</p>
+      </section>
+
+      <section id="trends" class="card">
+        <h2>Trends 前沿动态</h2>
+        <ul>
+          <li>模型更新追踪</li>
+          <li>论文速读</li>
+          <li>与你项目相关的资讯推荐</li>
+        </ul>
+      </section>
+    </main>
+
+    <template id="promptItemTpl">
+      <li class="prompt-item">
+        <h4></h4>
+        <p></p>
+      </li>
+    </template>
+
+    <script src="script.js"></script>
+  </body>
+</html>
